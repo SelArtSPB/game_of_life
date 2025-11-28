@@ -1,0 +1,138 @@
+.app {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 300px;
+  background-color: #2a2a2a;
+  padding: 20px;
+  overflow-y: auto;
+  border-right: 1px solid #444;
+}
+
+.sidebar h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #00ff00;
+}
+
+.sidebar h2 {
+  font-size: 18px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #ccc;
+}
+
+.section {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #444;
+}
+
+.section:last-child {
+  border-bottom: none;
+}
+
+.input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  background-color: #1a1a1a;
+  border: 1px solid #444;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #00ff00;
+}
+
+.button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  background-color: #444;
+  border: none;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.button:hover:not(:disabled) {
+  background-color: #555;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.button-primary {
+  background-color: #00aa00;
+}
+
+.button-primary:hover:not(:disabled) {
+  background-color: #00cc00;
+}
+
+.button-danger {
+  background-color: #aa0000;
+}
+
+.button-danger:hover:not(:disabled) {
+  background-color: #cc0000;
+}
+
+.slider {
+  width: 100%;
+  margin-top: 5px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  color: #ccc;
+  font-size: 14px;
+}
+
+.canvas-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #1a1a1a;
+  position: relative;
+}
+
+.canvas {
+  border: 1px solid #444;
+  cursor: crosshair;
+  background-color: #000;
+}
+
+.canvas-info {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #ccc;
+}
+
+p {
+  margin-bottom: 8px;
+  color: #ccc;
+  font-size: 14px;
+}
+
